@@ -107,7 +107,7 @@
   color: var(--muted);
   margin-top: -1rem;
   margin-bottom: 2.2rem;
-  padding-right: 25%;
+  text-wrap: balance;
 }
 
 .home-page .engagement-grid article {
@@ -145,10 +145,6 @@
     height: auto;
     aspect-ratio: 4 / 3;
     object-position: center 35%;
-  }
-
-  .home-page .research-context {
-    padding-right: 0;
   }
 
   .home-page .evidence-item {
