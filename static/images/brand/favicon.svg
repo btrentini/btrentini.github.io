@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Curitiba araucaria tree"><rect width="64" height="64" rx="14" fill="#f5f3ee"/><g fill="none" stroke="#4c0b22" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M32 53V17 M32 31C21 31 12 26 8 20 M32 31C43 31 52 26 56 20 M32 40C24 40 18 36 16 32 M32 40C40 40 46 36 48 32 M24 53H40"/>
-  </g>
-  <path fill="#4c0b22" d="M5 20C7 14 13 12 19 13C23 7 29 7 32 10C36 6 43 8 46 13C52 12 58 15 59 20Z"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Bruno Trentini B monogram with connected loops and a mathematical node">
+  <rect width="64" height="64" rx="14" fill="#4c0b22"/>
+  <path d="M20 13V51M20 13H32C48 13 48 31 32 31H20M20 31H34C52 31 52 51 34 51H20" fill="none" stroke="#f5f3ee" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="20" cy="31" r="4" fill="#e3a47e"/>
+</svg>
