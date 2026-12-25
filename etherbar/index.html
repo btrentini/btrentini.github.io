@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EtherBar — Ethernet in the Mac menu bar | Bruno Trentini</title>
+  <meta name="description" content="See which Ethernet port your Mac is using, make it the primary connection and test its speed from the menu bar.">
+  <link rel="canonical" href="https://www.trentini.tools/etherbar/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="EtherBar — Ethernet in the Mac menu bar">
+  <meta property="og:description" content="See your wired connections, switch network priority and run a speed test on a specific port.">
+  <meta property="og:url" content="https://www.trentini.tools/etherbar/">
+  <meta property="og:image" content="https://www.trentini.tools/etherbar/icon.png">
+  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="wrap"><a href="https://www.trentini.tools/">← All tools</a><a href="https://trentini.fyi/">Bruno Trentini</a></header>
+  <main>
+    <section class="hero wrap" aria-labelledby="title">
+      <div class="intro">
+        <img class="icon" src="icon.png" width="80" height="80" alt="">
+        <p class="platform">macOS menu-bar utility</p>
+        <h1 id="title">EtherBar</h1>
+        <p class="deck">See which Ethernet port your Mac is using, make it the primary connection and test its speed from the menu bar.</p>
+        <div class="actions"><a class="primary" href="#install">Install from source ↓</a><a href="https://github.com/btrentini/ethernet">View on GitHub ↗</a></div>
+      </div>
+      <figure>
+        <img src="panel.webp" width="728" height="1151" alt="EtherBar panel showing the primary Ethernet port, a disconnected dock and a speed test with download and upload results.">
+        <figcaption>Menu-bar panel with sample readings</figcaption>
+      </figure>
+    </section>
+    <div class="features wrap">
+      <section><h2>Inspect a port</h2><p>Open a port to see its link speed, addresses, router and live traffic. Click a value to copy it.</p></section>
+      <section><h2>Prefer Ethernet</h2><p>Move Ethernet above Wi-Fi in the macOS service order. Switch back from the same panel.</p></section>
+      <section><h2>Test the cable</h2><p>Measure latency, jitter, download and upload over Ethernet, even with a VPN active. Choose a port when several are connected.</p></section>
+    </div>
+    <section class="install wrap" id="install" aria-labelledby="install-title">
+      <div><h2 id="install-title">Install from source</h2><p>You’ll need macOS 13 or later, the Xcode command-line tools and Rust. These commands build EtherBar and install it in Applications.</p></div>
+      <pre tabindex="0" aria-label="Terminal commands to install EtherBar"><code>git clone https://github.com/btrentini/ethernet.git
+cd ethernet
+make install
+open -a EtherBar</code></pre>
+    </section>
+  </main>
+  <footer class="wrap"><span>Experimental software · Apache 2.0</span><a href="https://github.com/btrentini/ethernet#the-command-line">Command-line guide ↗</a></footer>
+</body>
+</html>

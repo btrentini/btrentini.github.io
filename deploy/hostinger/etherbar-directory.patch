@@ -1,0 +1,33 @@
+--- a/tools/index.html
++++ b/tools/index.html
+@@ -14,11 +14,11 @@
+   </script>
+   <meta name="robots" content="index, follow, max-image-preview:large" />
+-  <title>Tools by Bruno Trentini: Memoria, Camaleone, Pharos, Agenda, OUBS and Convoca</title>
+-  <meta name="description" content="Small tools by Bruno Trentini: Memoria, a native Mac performance monitor; Camaleone, an editor theme extension; Pharos, a STEM publishing directory; Agenda, a private meeting scheduler; OUBS, a proposed Oxford Brazilian Society programme; and Convoca, a Bayesian forecast of Brazil’s World Cup squad." />
++  <title>Tools by Bruno Trentini: Memoria, EtherBar, Camaleone, Pharos, Agenda, OUBS and Convoca</title>
++  <meta name="description" content="Small tools by Bruno Trentini: Memoria, a native Mac performance monitor; EtherBar, an Ethernet menu-bar utility; Camaleone, an editor theme extension; Pharos, a STEM publishing directory; Agenda, a private meeting scheduler; OUBS, a proposed Oxford Brazilian Society programme; and Convoca, a Bayesian forecast of Brazil’s World Cup squad." />
+   <meta name="author" content="Bruno Trentini" />
+   <link rel="canonical" href="https://www.trentini.tools/" />
+   <meta property="og:type" content="website" />
+   <meta property="og:title" content="Tools by Bruno Trentini" />
+-  <meta property="og:description" content="Memoria, Camaleone, Pharos, Agenda, OUBS and Convoca: tools and community projects by Bruno Trentini." />
++  <meta property="og:description" content="Memoria, EtherBar, Camaleone, Pharos, Agenda, OUBS and Convoca: tools and community projects by Bruno Trentini." />
+   <meta property="og:url" content="https://www.trentini.tools/" />
+   <meta property="og:image" content="https://www.trentini.tools/agenda/og-image.png" />
+@@ -45,4 +45,15 @@
+     </li>
+     <!-- Memoria:end -->
++    <!-- EtherBar:start -->
++    <li>
++      <a class="app" href="/etherbar/">
++        <img src="/etherbar/icon.png" alt="" width="64" height="64" />
++        <span class="kind">Mac networking · Experimental</span>
++        <h2>EtherBar</h2>
++        <p>See which Ethernet port your Mac is using, make it the primary connection and test its speed from the menu bar.</p>
++        <span class="go">Explore EtherBar →</span>
++      </a>
++    </li>
++    <!-- EtherBar:end -->
+     <!-- Camaleone:start -->
+     <li><a class="app" href="https://trentini.fyi/camaleone" rel="noopener"><img src="/static/images/applications/camaleone.png" alt="" width="64" height="64" /><span class="kind">Developer tooling</span><h2>Camaleone</h2><p>A VS Code and Cursor extension that recolours the interface to show which machine you are working on.</p><span class="go">Open Camaleone →</span></a></li>
